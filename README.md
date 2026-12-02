@@ -29,7 +29,7 @@ class AliJalayeri:
         "BSc": "Physics",
         "MSc": "Artificial Intelligence  # graduating soon",
     }
-    building = ["Mehrpol 🌉", "Hamsohbat 💬"]
+    building = ["Mehrpol 🌉", "Hamsohbat 💬", "Virtual S Pen ✏️"]
     believes = "Good software is invisible: it simply helps the right person at the right time."
 
     def current_focus(self):
@@ -86,6 +86,30 @@ A global, **anonymous peer-support** app that connects two people going through 
 <td width="30%" align="center" valign="middle">
 
 <a href="https://github.com/alijalayer/hamsohbat"><img src="https://raw.githubusercontent.com/alijalayer/hamsohbat/main/video/shots/home.png" width="200" alt="Hamsohbat home screen"></a>
+
+</td>
+</tr>
+<tr>
+<td width="70%" valign="top">
+
+#### ✏️ [Virtual S Pen — قلم نوری مجازی](https://github.com/alijalayer/virtual-s-pen)
+
+Turns any **Samsung Galaxy S** phone with an S Pen into a **native Windows Ink graphics tablet** — lightweight, driverless, and ultra-low latency over USB or Wi-Fi.
+
+- ✏️ Native `PT_PEN` injection via Windows `user32.dll` (1024 pressure levels, tilt X/Y, hover & barrel button)
+- ⚡ 18-byte binary protocol over `TCP_NODELAY` with unbuffered Android `MotionEvent` & historical sampling
+- 🔌 Self-contained `Virtual S Pen.exe` with bundled `adb.exe`, 1-click APK installer & auto Wi-Fi discovery
+- 🖐️ True stylus-only palm rejection, monitor aspect-ratio lock & edge-to-edge full-screen pad
+- 🌑 **AMOLED Black Mode** (`Volume Down` toggle) for dark, zero-glare drawing on Samsung OLED screens
+
+**Python · Win32 / Windows Ink · Java (Android SDK)**
+
+<a href="https://github.com/alijalayer/virtual-s-pen"><b>📖 Repository</b></a> · <a href="https://github.com/alijalayer/virtual-s-pen/releases/latest"><b>📦 Windows & Android</b></a>
+
+</td>
+<td width="30%" align="center" valign="middle">
+
+<a href="https://github.com/alijalayer/virtual-s-pen"><img src="https://raw.githubusercontent.com/alijalayer/virtual-s-pen/main/docs/screenshots/android-connect.png" width="185" alt="Virtual S Pen Android app"></a>
 
 </td>
 </tr>
