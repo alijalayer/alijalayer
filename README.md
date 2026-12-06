@@ -4,6 +4,8 @@
 
 <a href="https://mehrpol.cringeworld.ir"><img src="https://readme-typing-svg.demolab.com?font=Vazirmatn&weight=700&size=22&duration=3200&pause=900&color=08806B&center=true&vCenter=true&width=620&lines=MSc+student+in+Artificial+Intelligence;Physics+background%2C+engineer+at+heart;Creator+of+Mehrpol+%F0%9F%8C%89+%E2%80%94+help+that+arrives+directly;Full-stack%3A+from+idea+to+server+to+Android" alt="Typing intro"></a>
 
+<a href="https://www.linkedin.com/in/ali-jalayer"><img src="https://img.shields.io/badge/LinkedIn-ali--jalayer-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<img src="https://img.shields.io/badge/Remote-Available_Worldwide-38BDF8?style=for-the-badge" alt="Remote Worldwide">
 <a href="https://mehrpol.cringeworld.ir"><img src="https://img.shields.io/badge/Mehrpol-live-08806b?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Mehrpol live"></a>
 <img src="https://img.shields.io/badge/MSc-Artificial%20Intelligence-34d3b4?style=for-the-badge&logo=openai&logoColor=white" alt="MSc AI">
 <img src="https://img.shields.io/badge/BSc-Physics-f0a53a?style=for-the-badge&logo=atom&logoColor=white" alt="BSc Physics">
@@ -35,6 +37,20 @@ class AliJalayeri:
     def current_focus(self):
         return ["machine learning", "trustworthy systems", "products with real social impact"]
 ```
+
+---
+
+### 🎬 15s Engineering & Motion Showreel
+
+<div align="center">
+
+<a href="https://github.com/alijalayer/alijalayer/releases/tag/showreel">
+  <img src="assets/showreel-preview.gif" width="680" alt="Ali Jalayer 15s Engineering and Motion Showreel" />
+</a>
+
+<sub>15s code-driven showreel (1080p @ 60fps + synced audio) — <a href="https://github.com/alijalayer/alijalayer/releases/tag/showreel"><b>Watch / Download Full HD MP4</b></a> · <a href="https://www.linkedin.com/in/ali-jalayer"><b>LinkedIn</b></a></sub>
+
+</div>
 
 ---
 
