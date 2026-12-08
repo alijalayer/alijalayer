@@ -148,7 +148,7 @@ An end-to-end **Persian math learning platform** for middle-school students (gra
 </td>
 <td width="30%" align="center" valign="middle">
 
-<a href="https://github.com/alijalayer/madar-riazi"><img src="https://raw.githubusercontent.com/alijalayer/madar-riazi/main/android/res/mipmap-xxxhdpi/ic_launcher.png" width="140" alt="Madar Riazi Android app"></a>
+<a href="https://github.com/alijalayer/madar-riazi"><img src="https://raw.githubusercontent.com/alijalayer/madar-riazi/main/docs/screenshots/android-home.png" width="200" alt="Madar Riazi Android app home screen"></a>
 
 </td>
 </tr>
