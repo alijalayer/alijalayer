@@ -6,6 +6,7 @@
 
 <a href="https://www.linkedin.com/in/ali-jalayer"><img src="https://img.shields.io/badge/LinkedIn-ali--jalayer-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <img src="https://img.shields.io/badge/Remote-Available_Worldwide-38BDF8?style=for-the-badge" alt="Remote Worldwide">
+<a href="https://riazi.cringeworld.ir"><img src="https://img.shields.io/badge/Madar%20Riazi-live-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Madar Riazi live"></a>
 <a href="https://mehrpol.cringeworld.ir"><img src="https://img.shields.io/badge/Mehrpol-live-08806b?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Mehrpol live"></a>
 <img src="https://img.shields.io/badge/MSc-Artificial%20Intelligence-34d3b4?style=for-the-badge&logo=openai&logoColor=white" alt="MSc AI">
 <img src="https://img.shields.io/badge/BSc-Physics-f0a53a?style=for-the-badge&logo=atom&logoColor=white" alt="BSc Physics">
@@ -31,7 +32,7 @@ class AliJalayeri:
         "BSc": "Physics",
         "MSc": "Artificial Intelligence  # graduating soon",
     }
-    building = ["Mehrpol 🌉", "Hamsohbat 💬", "Virtual S Pen ✏️", "Madar Riazi 📐"]
+    building = ["Madar Riazi 📐", "Mehrpol 🌉", "Hamsohbat 💬", "Virtual S Pen ✏️"]
     believes = "Good software is invisible: it simply helps the right person at the right time."
 
     def current_focus(self):
@@ -57,6 +58,29 @@ class AliJalayeri:
 ### 🚀 Featured projects
 
 <table>
+<tr>
+<td width="70%" valign="top">
+
+#### 📐 [Madar Riazi — مدار ریاضی (ریاضی‌آموز)](https://github.com/alijalayer/madar-riazi)
+
+An end-to-end **Persian math learning platform** for middle-school students (grades 7–9) combining a **web portal & teacher panel**, a **LiveKit real-time voice classroom**, and a **zero-dependency native Android app**.
+
+- 📚 **917 offline & online questions** (MCQ & descriptive) with step-by-step solutions, bookmarks & study streaks
+- 🧪 Offline interactive math labs (prime sieve, geometry, algebra, roots & powers) + 60s speed challenge & 3D flashcards
+- 🎙️ Isolated **LiveKit WebRTC** voice classroom with multi-page whiteboard, screen sharing, chat & polls
+- 🔄 Bidirectional sync with the web portal, homework photo uploads & automatic **in-app APK updater** (`Android 5–17`)
+
+**Node.js · node:sqlite · LiveKit WebRTC · Java (Android SDK)**
+
+<a href="https://riazi.cringeworld.ir"><b>🌐 Live portal</b></a> · <a href="https://github.com/alijalayer/madar-riazi"><b>📖 Repository</b></a> · <a href="https://github.com/alijalayer/madar-riazi/releases/latest"><b>📦 Android APK</b></a>
+
+</td>
+<td width="30%" align="center" valign="middle">
+
+<a href="https://github.com/alijalayer/madar-riazi"><img src="https://raw.githubusercontent.com/alijalayer/madar-riazi/main/docs/screenshots/android-home.png" width="200" alt="Madar Riazi Android app home screen"></a>
+
+</td>
+</tr>
 <tr>
 <td width="70%" valign="top">
 
@@ -126,29 +150,6 @@ Turns any **Samsung Galaxy S** phone with an S Pen into a **native Windows Ink g
 <td width="30%" align="center" valign="middle">
 
 <a href="https://github.com/alijalayer/virtual-s-pen"><img src="https://raw.githubusercontent.com/alijalayer/virtual-s-pen/main/docs/screenshots/android-connect.png" width="185" alt="Virtual S Pen Android app"></a>
-
-</td>
-</tr>
-<tr>
-<td width="70%" valign="top">
-
-#### 📐 [Madar Riazi — مدار ریاضی (ریاضی‌آموز)](https://github.com/alijalayer/madar-riazi)
-
-An end-to-end **Persian math learning platform** for middle-school students (grades 7–9) combining a **web portal & teacher panel**, a **LiveKit real-time voice classroom**, and a **zero-dependency native Android app**.
-
-- 📚 **917 offline & online questions** (MCQ & descriptive) with step-by-step solutions, bookmarks & study streaks
-- 🧪 Offline interactive math labs (prime sieve, geometry, algebra, roots & powers) + 60s speed challenge & 3D flashcards
-- 🎙️ Isolated **LiveKit WebRTC** voice classroom with multi-page whiteboard, screen sharing, chat & polls
-- 🔄 Bidirectional sync with the web portal, homework photo uploads & automatic **in-app APK updater** (`Android 5–17`)
-
-**Node.js · node:sqlite · LiveKit WebRTC · Java (Android SDK)**
-
-<a href="https://riazi.cringeworld.ir"><b>🌐 Live portal</b></a> · <a href="https://github.com/alijalayer/madar-riazi"><b>📖 Repository</b></a> · <a href="https://github.com/alijalayer/madar-riazi/releases/latest"><b>📦 Android APK</b></a>
-
-</td>
-<td width="30%" align="center" valign="middle">
-
-<a href="https://github.com/alijalayer/madar-riazi"><img src="https://raw.githubusercontent.com/alijalayer/madar-riazi/main/docs/screenshots/android-home.png" width="200" alt="Madar Riazi Android app home screen"></a>
 
 </td>
 </tr>
