@@ -1,5 +1,9 @@
 <div align="center">
 
+### [Interactive portfolio ↗](https://alijalayer.github.io/) &nbsp; · &nbsp; [نمونه‌کارها و رزومهٔ فارسی](https://alijalayer.github.io/fa/)
+
+Try the demos, watch the product tour or download my [résumé](https://alijalayer.github.io/docs/Ali-Jalayer-Resume-EN.pdf) and [CV](https://alijalayer.github.io/docs/Ali-Jalayer-CV-EN.pdf).
+
 <img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:08806b,50:34d3b4,100:f0a53a&text=Ali%20Jalayeri&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=Physics%20%E2%86%92%20Artificial%20Intelligence%20%C2%B7%20Building%20software%20that%20helps%20people&descSize=16&descAlignY=58" width="100%" alt="Ali Jalayeri">
 
 <a href="https://mehrpol.cringeworld.ir"><img src="https://readme-typing-svg.demolab.com?font=Vazirmatn&weight=700&size=22&duration=3200&pause=900&color=08806B&center=true&vCenter=true&width=620&lines=MSc+student+in+Artificial+Intelligence;Physics+background%2C+engineer+at+heart;Creator+of+Mehrpol+%F0%9F%8C%89+%E2%80%94+help+that+arrives+directly;Full-stack%3A+from+idea+to+server+to+Android" alt="Typing intro"></a>
