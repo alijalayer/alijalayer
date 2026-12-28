@@ -136,6 +136,30 @@ Anonymous global peer-support demo connecting people through difficult moments w
 
 </td>
 </tr>
+<tr>
+<td width="70%" valign="top">
+
+#### 🎮 [Night Relay · Tactical FPS](https://github.com/alijalayer/night-relay)
+
+An offline **first-person stealth mission** for Windows. Cut the floodlights, slip past six patrols and recover the intel before reinforcements arrive.
+
+- Guards react to noise and light, then search your last known position.
+- Switch between a carbine and a pistol. Hear your footsteps change as you move indoors.
+- Freeze the scene to compare **12 rendering effects**, including planar reflections and volumetric fog.
+
+**Godot 4.4.1 · GDScript · Forward+ · Windows x64**
+
+<a href="https://github.com/alijalayer/night-relay/releases/latest"><b>Download for Windows</b></a> · <a href="https://github.com/alijalayer/night-relay"><b>Repository</b></a> · <a href="https://github.com/alijalayer/night-relay/blob/main/docs/development.md#performance"><b>Benchmark</b></a>
+
+</td>
+<td width="30%" align="center" valign="middle">
+
+<a href="https://github.com/alijalayer/night-relay"><img src="https://raw.githubusercontent.com/alijalayer/night-relay/main/docs/play.jpg" width="320" alt="Night Relay: approach to the tower"></a>
+
+<a href="https://github.com/alijalayer/night-relay"><img src="https://raw.githubusercontent.com/alijalayer/night-relay/main/docs/night.jpg" width="320" alt="Patrol under night vision"></a>
+
+</td>
+</tr>
 </table>
 
 ---
