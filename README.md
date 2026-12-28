@@ -12,11 +12,11 @@
 
 <p>
   <a href="https://alijalayer.github.io/"><img src="https://img.shields.io/badge/Portfolio-alijalayer.github.io-0f766e?style=flat-square&logo=googlechrome&logoColor=white" alt="Interactive Portfolio" /></a>
-  <a href="https://alijalayer.github.io/fa/"><img src="https://img.shields.io/badge/%D9%86%D9%85%D9%88%D9%86%D9%87%E2%80%8C%DA%A9%D8%A7%D8%B1%D9%87%D8%A7_%D9%88_%D8%B1%D8%B2%D9%88%D9%85%D9%87-FA-1e293b?style=flat-square" alt="Persian Portfolio" /></a>
+  <a href="https://alijalayer.github.io/fa/"><img src="https://img.shields.io/badge/Portfolio-Persian_(FA)-1e293b?style=flat-square" alt="Persian Portfolio" /></a>
   <a href="https://alijalayer.github.io/docs/Ali-Jalayer-Resume-EN.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-0284c7?style=flat-square&logo=readthedocs&logoColor=white" alt="English Resume PDF" /></a>
-  <a href="https://fahmito.ir"><img src="https://img.shields.io/badge/Fahmito-Live_Product-6366f1?style=flat-square&logo=vercel&logoColor=white" alt="Fahmito Live" /></a>
+  <a href="https://fahmito.ir"><img src="https://img.shields.io/badge/Fahmito-Live-6366f1?style=flat-square&logo=vercel&logoColor=white" alt="Fahmito Live" /></a>
   <a href="https://www.linkedin.com/in/ali-jalayer/"><img src="https://img.shields.io/badge/LinkedIn-ali--jalayer-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:alijalayer79@gmail.com"><img src="https://img.shields.io/badge/Email-alijalayer79%40gmail.com-1e293b?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:alijalayer79@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-1e293b?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <picture>
