@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="60%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#ecfeff"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#cbd5e1" stroke-width="0.7" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="280" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="280" rx="18" fill="url(#grid)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="17.25" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Status pill -->
+  <rect x="52" y="42" width="276" height="30" rx="15" fill="#ccfbf1" stroke="#0f766e" stroke-opacity="0.35" stroke-width="1"/>
+  <circle cx="71" cy="57" r="4.5" fill="#0f766e"/>
+  <text x="85" y="61.5" fill="#115e59" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="0.4">OPEN TO REMOTE WORLDWIDE</text>
+
+  <!-- Main Name & Positioning -->
+  <text x="52" y="132" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-1.2">Ali Jalayer</text>
+  <rect x="52" y="149" width="120" height="3.5" rx="1.75" fill="url(#accent)"/>
+
+  <text x="52" y="188" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="600">AI &amp; Full-Stack Software Engineer · M.Sc. Artificial Intelligence</text>
+  <text x="52" y="222" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">Building AI agents, real-time WebRTC apps, low-latency tools &amp; production web platforms.</text>
+
+  <!-- Right Minimal Terminal Card -->
+  <g transform="translate(825, 42)">
+    <rect width="325" height="196" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+    <circle cx="20" cy="18" r="4.5" fill="#cbd5e1"/>
+    <circle cx="35" cy="18" r="4.5" fill="#cbd5e1"/>
+    <circle cx="50" cy="18" r="4.5" fill="#cbd5e1"/>
+    <line x1="0" y1="34" x2="325" y2="34" stroke="#e2e8f0" stroke-width="1"/>
+
+    <text x="18" y="60" fill="#0f766e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">$ whoami --brief</text>
+    <text x="18" y="86" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">stack  :</text>
+    <text x="86" y="86" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">Python, TS, Next.js, Node</text>
+    <text x="18" y="110" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">ai     :</text>
+    <text x="86" y="110" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">Gemini API, Agents, MCP, RAG</text>
+    <text x="18" y="134" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">ship   :</text>
+    <text x="86" y="134" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">fahmito.ir, virtual-s-pen</text>
+    <text x="18" y="158" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">tz     :</text>
+    <text x="86" y="158" fill="#0284c7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">UTC+3:30 (EU/UK overlap)</text>
+    <text x="18" y="182" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">&gt; alijalayer.github.io</text>
+  </g>
+</svg>

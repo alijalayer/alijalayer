@@ -1,159 +1,138 @@
 <div align="center">
 
-### [Interactive portfolio ↗](https://alijalayer.github.io/) &nbsp; · &nbsp; [نمونه‌کارها و رزومهٔ فارسی](https://alijalayer.github.io/fa/)
+<a href="https://alijalayer.github.io/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
+    <img src="assets/hero-dark.svg" width="100%" alt="Ali Jalayer — AI &amp; Full-Stack Software Engineer" />
+  </picture>
+</a>
 
-Try the demos, watch the product tour or download my [résumé](https://alijalayer.github.io/docs/Ali-Jalayer-Resume-EN.pdf) and [CV](https://alijalayer.github.io/docs/Ali-Jalayer-CV-EN.pdf).
+<br />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:08806b,50:34d3b4,100:f0a53a&text=Ali%20Jalayeri&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=Physics%20%E2%86%92%20Artificial%20Intelligence%20%C2%B7%20Building%20software%20that%20helps%20people&descSize=16&descAlignY=58" width="100%" alt="Ali Jalayeri">
+<p>
+  <a href="https://alijalayer.github.io/"><img src="https://img.shields.io/badge/Portfolio-alijalayer.github.io-0f766e?style=flat-square&logo=googlechrome&logoColor=white" alt="Interactive Portfolio" /></a>
+  <a href="https://alijalayer.github.io/fa/"><img src="https://img.shields.io/badge/%D9%86%D9%85%D9%88%D9%86%D9%87%E2%80%8C%DA%A9%D8%A7%D8%B1%D9%87%D8%A7_%D9%88_%D8%B1%D8%B2%D9%88%D9%85%D9%87-FA-1e293b?style=flat-square" alt="Persian Portfolio" /></a>
+  <a href="https://alijalayer.github.io/docs/Ali-Jalayer-Resume-EN.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-0284c7?style=flat-square&logo=readthedocs&logoColor=white" alt="English Resume PDF" /></a>
+  <a href="https://fahmito.ir"><img src="https://img.shields.io/badge/Fahmito-Live_Product-6366f1?style=flat-square&logo=vercel&logoColor=white" alt="Fahmito Live" /></a>
+  <a href="https://www.linkedin.com/in/ali-jalayer/"><img src="https://img.shields.io/badge/LinkedIn-ali--jalayer-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:alijalayer79@gmail.com"><img src="https://img.shields.io/badge/Email-alijalayer79%40gmail.com-1e293b?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-<a href="https://mehrpol.cringeworld.ir"><img src="https://readme-typing-svg.demolab.com?font=Vazirmatn&weight=700&size=22&duration=3200&pause=900&color=08806B&center=true&vCenter=true&width=620&lines=MSc+student+in+Artificial+Intelligence;Physics+background%2C+engineer+at+heart;Creator+of+Mehrpol+%F0%9F%8C%89+%E2%80%94+help+that+arrives+directly;Full-stack%3A+from+idea+to+server+to+Android" alt="Typing intro"></a>
-
-<a href="https://www.linkedin.com/in/ali-jalayer"><img src="https://img.shields.io/badge/LinkedIn-ali--jalayer-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<img src="https://img.shields.io/badge/Remote-Available_Worldwide-38BDF8?style=for-the-badge" alt="Remote Worldwide">
-<a href="https://riazi.cringeworld.ir"><img src="https://img.shields.io/badge/Madar%20Riazi-live-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Madar Riazi live"></a>
-<a href="https://mehrpol.cringeworld.ir"><img src="https://img.shields.io/badge/Mehrpol-live-08806b?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Mehrpol live"></a>
-<img src="https://img.shields.io/badge/MSc-Artificial%20Intelligence-34d3b4?style=for-the-badge&logo=openai&logoColor=white" alt="MSc AI">
-<img src="https://img.shields.io/badge/BSc-Physics-f0a53a?style=for-the-badge&logo=atom&logoColor=white" alt="BSc Physics">
-<img src="https://komarev.com/ghpvc/?username=alijalayer&style=for-the-badge&color=1f2430&label=PROFILE+VIEWS" alt="Profile views">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/metrics-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/metrics-light.svg" />
+  <img src="assets/metrics-dark.svg" width="100%" alt="Engineering Highlights" />
+</picture>
 
 </div>
 
-<div dir="rtl">
+<br />
 
-> سلام! من **علی جلایری** هستم؛ دانشجوی کارشناسی ارشد هوش مصنوعی با پیش‌زمینهٔ فیزیک. دوست دارم ایده‌هایی بسازم که مستقیم به زندگی آدم‌ها کمک کنند؛ از فکر اولیه تا سرور، اپ اندروید و تجربهٔ کاربری.
-
-</div>
-
----
-
-### 🧬 `whoami`
-
-```python
-class AliJalayeri:
-    """Physicist by training, AI engineer by choice, builder by habit."""
-
-    education = {
-        "BSc": "Physics",
-        "MSc": "Artificial Intelligence  # graduating soon",
-    }
-    building = ["Madar Riazi 📐", "Mehrpol 🌉", "Hamsohbat 💬", "Virtual S Pen ✏️"]
-    believes = "Good software is invisible: it simply helps the right person at the right time."
-
-    def current_focus(self):
-        return ["machine learning", "trustworthy systems", "products with real social impact"]
-```
-
----
-
-### 🎬 15s Engineering & Motion Showreel
+### Engineering &amp; Motion Showreel
 
 <div align="center">
 
 <a href="https://github.com/alijalayer/alijalayer/releases/tag/showreel">
-  <img src="assets/showreel-preview.gif" width="680" alt="Ali Jalayer 15s Engineering and Motion Showreel" />
+  <img src="assets/showreel-preview.gif" width="760" alt="Ali Jalayer 15s Engineering and Motion Showreel" />
 </a>
 
-<sub>15s code-driven showreel (1080p @ 60fps + synced audio) — <a href="https://github.com/alijalayer/alijalayer/releases/tag/showreel"><b>Watch / Download Full HD MP4</b></a> · <a href="https://www.linkedin.com/in/ali-jalayer"><b>LinkedIn</b></a></sub>
+<sub>15s code-driven showreel (1080p @ 60fps + synced audio) · <a href="https://github.com/alijalayer/alijalayer/releases/tag/showreel"><b>Watch / Download Full HD MP4</b></a> · <a href="https://alijalayer.github.io/"><b>Interactive Portfolio ↗</b></a></sub>
 
 </div>
 
 ---
 
-### 🚀 Featured projects
+### Selected Production &amp; Open-Source Work
 
 <table>
 <tr>
-<td width="70%" valign="top">
+<td width="68%" valign="top">
 
-#### 📐 [Madar Riazi — مدار ریاضی (ریاضی‌آموز)](https://github.com/alijalayer/madar-riazi)
+#### [Fahmito (فهمیتو) — Live Math &amp; Science Learning Platform](https://fahmito.ir) <sup>`LIVE`</sup>
 
-An end-to-end **Persian math learning platform** for middle-school students (grades 7–9) combining a **web portal & teacher panel**, a **LiveKit real-time voice classroom**, and a **zero-dependency native Android app**.
+End-to-end commercial education platform for middle-school students (grades 7–9), combining a **web portal &amp; teacher dashboard**, an isolated **LiveKit WebRTC voice classroom**, and a **zero-dependency native Java Android app**.
 
-- 📚 **917 offline & online questions** (MCQ & descriptive) with step-by-step solutions, bookmarks & study streaks
-- 🧪 Offline interactive math labs (prime sieve, geometry, algebra, roots & powers) + 60s speed challenge & 3D flashcards
-- 🎙️ Isolated **LiveKit WebRTC** voice classroom with multi-page whiteboard, screen sharing, chat & polls
-- 🔄 Bidirectional sync with the web portal, homework photo uploads & automatic **in-app APK updater** (`Android 5–17`)
+- **917+ offline &amp; online questions** with step-by-step solutions, interactive math labs, speed challenges, and 3D flashcards
+- **LiveKit WebRTC voice classroom** with multi-page whiteboard, screen sharing, real-time chat, and polls
+- **~460 KB pure Java Android APK** supporting **Android 5.0–17** with bidirectional sync and automatic **in-app APK updates**
 
-**Node.js · node:sqlite · LiveKit WebRTC · Java (Android SDK)**
+`Node.js` · `node:sqlite` · `LiveKit WebRTC` · `Pure Java (Android SDK)` · `Linux / CDN`
 
-<a href="https://riazi.cringeworld.ir"><b>🌐 Live portal</b></a> · <a href="https://github.com/alijalayer/madar-riazi"><b>📖 Repository</b></a> · <a href="https://github.com/alijalayer/madar-riazi/releases/latest"><b>📦 Android APK</b></a>
-
-</td>
-<td width="30%" align="center" valign="middle">
-
-<a href="https://github.com/alijalayer/madar-riazi"><img src="https://raw.githubusercontent.com/alijalayer/madar-riazi/main/docs/screenshots/android-home.png" width="200" alt="Madar Riazi Android app home screen"></a>
+<a href="https://fahmito.ir"><b>Live platform ↗</b></a> &nbsp;·&nbsp; <a href="https://alijalayer.github.io/"><b>Case study ↗</b></a>
 
 </td>
-</tr>
-<tr>
-<td width="70%" valign="top">
+<td width="32%" align="center" valign="middle">
 
-#### 🌉 [Mehrpol — مهرپل](https://github.com/alijalayer/mehrpol)
-
-An open, transparent platform where donors pay **verified bills and debts** of families in need — the money goes **straight to the utility or creditor**, never through a middleman.
-
-- 🔐 AES-256 encrypted identities & documents, strict CSP, audit log
-- 🧾 Bill IDs verified by check digits; public payment ledger
-- 🏅 Levels, medals, verifiable certificates, honor wall
-- 🎁 Gift & memorial cards, monthly giving circle, sponsored campaigns
-- 📱 Android app with in-app updates · 🌗 day/night · RTL Persian
-
-**Node.js · Fastify · SQLite · Vanilla JS · Capacitor**
-
-<a href="https://mehrpol.cringeworld.ir"><b>🌐 Live demo</b></a> · <a href="https://github.com/alijalayer/mehrpol/releases/latest"><b>📦 Android</b></a>
-
-</td>
-<td width="30%" align="center" valign="middle">
-
-<a href="https://mehrpol.cringeworld.ir"><img src="https://raw.githubusercontent.com/alijalayer/mehrpol/main/docs/screenshots/home-light.png?v=2" width="200" alt="Mehrpol home screen"></a>
+<a href="https://fahmito.ir"><img src="assets/fahmito-android.png" width="200" alt="Fahmito Android app home screen" /></a>
 
 </td>
 </tr>
+
 <tr>
-<td width="70%" valign="top">
+<td width="68%" valign="top">
 
-#### 💬 [Hamsohbat — هم‌صحبت](https://github.com/alijalayer/hamsohbat)
+#### [Virtual S Pen — Driverless Windows Ink Graphics Tablet](https://github.com/alijalayer/virtual-s-pen) <sup>`OPEN SOURCE`</sup>
 
-A global, **anonymous peer-support** app that connects two people going through a very hard moment, so they can talk to someone who truly understands.
+Turns any **Samsung Galaxy S** phone with an S Pen into a **native Windows Ink graphics tablet** — lightweight, driverless, and ultra-low latency over USB (ADB) or Wi-Fi.
 
-- 🧩 Three-step projective check-in, with an AI read-out and guided breathing
-- 🌍 Live matches on an interactive globe — by age and mood
-- 🤖 AI chat (Gemini / Claude) with **live two-way translation** and risk detection
-- 🆘 SOS screen: emergency numbers and a route to a human counsellor
-- 🌧️ Calm tools: 4-4-6 breathing, on-device rain/sea/night sounds, private journal
+- Native `PT_PEN` injection via Windows `user32.dll` (**1024 pressure levels**, X/Y tilt, hover &amp; barrel button)
+- Custom **18-byte binary protocol** over `TCP_NODELAY` with unbuffered Android `MotionEvent` &amp; historical sampling
+- Self-contained `Virtual S Pen.exe` with bundled `adb.exe`, 1-click APK installer, auto Wi-Fi discovery &amp; **AMOLED Black Mode**
 
-**HTML · JavaScript · Android** &nbsp;·&nbsp; idea & design by **Naeim Jalayeri** (psychology)
+`Python` · `Win32 / Windows Ink API` · `Java (Android SDK)` · `TCP / ADB`
 
-<sub>⚠️ Simulated demo — not a crisis service. In Iran: emergency **115**, counselling line **1480**, social emergency **123** · elsewhere: <a href="https://findahelpline.com">findahelpline.com</a></sub>
+<a href="https://github.com/alijalayer/virtual-s-pen"><b>Repository ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/alijalayer/virtual-s-pen/releases/latest"><b>Windows &amp; Android Releases ↗</b></a>
 
 </td>
-<td width="30%" align="center" valign="middle">
+<td width="32%" align="center" valign="middle">
 
-<a href="https://github.com/alijalayer/hamsohbat"><img src="https://raw.githubusercontent.com/alijalayer/hamsohbat/main/video/shots/home.png" width="200" alt="Hamsohbat home screen"></a>
+<a href="https://github.com/alijalayer/virtual-s-pen"><img src="https://raw.githubusercontent.com/alijalayer/virtual-s-pen/main/docs/screenshots/android-connect.png" width="185" alt="Virtual S Pen Android app" /></a>
 
 </td>
 </tr>
+
 <tr>
-<td width="70%" valign="top">
+<td width="68%" valign="top">
 
-#### ✏️ [Virtual S Pen — قلم نوری مجازی](https://github.com/alijalayer/virtual-s-pen)
+#### [Mehrpol (مهرپل) — Transparent Bill-Payment Platform](https://github.com/alijalayer/mehrpol) <sup>`OPEN SOURCE`</sup>
 
-Turns any **Samsung Galaxy S** phone with an S Pen into a **native Windows Ink graphics tablet** — lightweight, driverless, and ultra-low latency over USB or Wi-Fi.
+Transparent donation platform where donors pay **verified utility bills and debts** of families in need directly to the creditor, with zero middlemen.
 
-- ✏️ Native `PT_PEN` injection via Windows `user32.dll` (1024 pressure levels, tilt X/Y, hover & barrel button)
-- ⚡ 18-byte binary protocol over `TCP_NODELAY` with unbuffered Android `MotionEvent` & historical sampling
-- 🔌 Self-contained `Virtual S Pen.exe` with bundled `adb.exe`, 1-click APK installer & auto Wi-Fi discovery
-- 🖐️ True stylus-only palm rejection, monitor aspect-ratio lock & edge-to-edge full-screen pad
-- 🌑 **AMOLED Black Mode** (`Volume Down` toggle) for dark, zero-glare drawing on Samsung OLED screens
+- **AES-256 encrypted** identities &amp; documents, strict CSP, audit logging, and **34 automated Node.js tests**
+- Check-digit bill ID verification, public payment ledger, verifiable certificates, and sponsored campaigns
+- Cross-platform Android app with in-app updates, day/night mode, and RTL Persian UI
 
-**Python · Win32 / Windows Ink · Java (Android SDK)**
+`Node.js` · `Fastify` · `SQLite` · `JavaScript` · `Capacitor Android`
 
-<a href="https://github.com/alijalayer/virtual-s-pen"><b>📖 Repository</b></a> · <a href="https://github.com/alijalayer/virtual-s-pen/releases/latest"><b>📦 Windows & Android</b></a>
+<a href="https://mehrpol.cringeworld.ir"><b>Live demo ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/alijalayer/mehrpol"><b>Repository ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/alijalayer/mehrpol/releases/latest"><b>Android APK ↗</b></a>
 
 </td>
-<td width="30%" align="center" valign="middle">
+<td width="32%" align="center" valign="middle">
 
-<a href="https://github.com/alijalayer/virtual-s-pen"><img src="https://raw.githubusercontent.com/alijalayer/virtual-s-pen/main/docs/screenshots/android-connect.png" width="185" alt="Virtual S Pen Android app"></a>
+<a href="https://mehrpol.cringeworld.ir"><img src="https://raw.githubusercontent.com/alijalayer/mehrpol/main/docs/screenshots/home-light.png?v=2" width="200" alt="Mehrpol home screen" /></a>
+
+</td>
+</tr>
+
+<tr>
+<td width="68%" valign="top">
+
+#### [Hamsohbat (هم‌صحبت) — AI-Assisted Peer-Support Prototype](https://github.com/alijalayer/hamsohbat) <sup>`OPEN SOURCE`</sup>
+
+Anonymous global peer-support demo connecting people through difficult moments with guided calm tools and AI translation *(idea &amp; psychology design by Naeim Jalayeri)*.
+
+- Interactive globe matching by age and mood, 3-step projective check-in, and guided 4-4-6 breathing + ambient audio
+- **Gemini / Claude** AI chat with **live two-way translation**, risk detection, and quick SOS helpline routing
+
+`HTML5` · `JavaScript` · `Gemini / Claude APIs` · `Android`
+
+<a href="https://github.com/alijalayer/hamsohbat"><b>Repository ↗</b></a>
+
+</td>
+<td width="32%" align="center" valign="middle">
+
+<a href="https://github.com/alijalayer/hamsohbat"><img src="https://raw.githubusercontent.com/alijalayer/hamsohbat/main/video/shots/home.png" width="200" alt="Hamsohbat home screen" /></a>
 
 </td>
 </tr>
@@ -161,36 +140,38 @@ Turns any **Samsung Galaxy S** phone with an S Pen into a **native Windows Ink g
 
 ---
 
-### 🛠️ Toolbox
+### Core Stack &amp; Capabilities
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,js,nodejs,html,css,sqlite,linux,git,github&perline=9" alt="Tools">
-</p>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,ts,js,nextjs,react,nodejs,cloudflare,sqlite,java,androidstudio,linux,docker,git,github&perline=14&theme=dark" alt="Tech Stack" />
+</div>
 
-| Area | What I work with |
+<br />
+
+| Domain | Production Focus |
 |---|---|
-| 🤖 **AI & research** | Machine learning, deep learning, data analysis — the core of my MSc |
-| ⚙️ **Back end** | Node.js, Fastify, SQLite, REST APIs, security by design |
-| 🎨 **Front end** | Vanilla JS, HTML, CSS, RTL & accessible interfaces, PWA |
-| 📱 **Mobile** | Android via Capacitor, signed releases, in-app updates |
-| 🐧 **Ops** | Linux servers, Apache, HTTPS (Let's Encrypt), systemd |
+| **AI &amp; Agents** | Google Gemini API &amp; Live API, Model Context Protocol (MCP), RAG pipelines, structured tool calling, autonomous workflow automation |
+| **Full-Stack &amp; Edge** | Next.js, React, TypeScript, Node.js, Fastify, Cloudflare Workers (D1, R2, Durable Objects), SQLite, REST APIs, Core Web Vitals |
+| **Systems &amp; Mobile** | Pure Java Android SDK (offline-first &amp; auto-updating APKs), Capacitor, Python Win32 / Windows Ink API, LiveKit WebRTC |
+| **Ops &amp; Visual Engineering** | Linux servers, Nginx/Apache, Let's Encrypt HTTPS, systemd, FFmpeg, Three.js / WebGL, programmatic product demo videos |
 
 ---
 
-### 📊 Activity
+### GitHub Activity
 
 <div align="center">
-<img src="https://streak-stats.demolab.com?user=alijalayer&hide_border=true&background=00000000&ring=08806B&fire=F0A53A&currStreakLabel=08806B&sideLabels=6b6f7a&dates=6b6f7a&currStreakNum=08806B&sideNums=08806B" height="165" alt="Streak">
+  <img src="https://streak-stats.demolab.com?user=alijalayer&hide_border=true&background=00000000&ring=14b8a6&fire=f59e0b&currStreakLabel=14b8a6&sideLabels=94a3b8&dates=64748b&currStreakNum=14b8a6&sideNums=14b8a6" height="160" alt="GitHub Streak" />
 </div>
 
 ---
 
+<div dir="rtl" align="center">
+
+<sub>سلام! من <b>علی جلایری</b> هستم؛ دانشجوی کارشناسی ارشد هوش مصنوعی دانشگاه فردوسی مشهد با پیش‌زمینهٔ فیزیک. نرم‌افزارهایی می‌سازم که واقعاً به کار مردم بیایند؛ از ایده تا سرور، هوش مصنوعی و اپ اندروید.</sub>
+
+</div>
+
 <div align="center">
-
-**🌐 [mehrpol.cringeworld.ir](https://mehrpol.cringeworld.ir)** &nbsp;·&nbsp; 📍 Iran
-
-<sub>«نگذاریم چراغ هیچ خانه‌ای خاموش بماند»</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=0:f0a53a,50:34d3b4,100:08806b" width="100%" alt="">
-
+  <br />
+  <a href="https://alijalayer.github.io/"><b>alijalayer.github.io</b></a> &nbsp;·&nbsp; <a href="https://fahmito.ir"><b>fahmito.ir</b></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/ali-jalayer/"><b>LinkedIn</b></a> &nbsp;·&nbsp; <a href="mailto:alijalayer79@gmail.com"><b>alijalayer79@gmail.com</b></a>
 </div>
