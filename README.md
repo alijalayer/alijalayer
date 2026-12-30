@@ -29,6 +29,96 @@
 
 <br />
 
+### Available for Contracts, AI Automation &amp; Full-Stack Builds
+
+<div align="center">
+  <a href="mailto:alijalayer79@gmail.com">
+    <img src="assets/promo-services-banner.png" width="100%" alt="Build Fast. Ship Production. AI Agents, Telegram Bots, and Full-Stack Engineering by Ali Jalayer" />
+  </a>
+</div>
+
+<p>Fast, production-ready delivery from system architecture to live edge deployment for startups, agencies, and businesses worldwide. Available for remote contracts (USD, EUR, or USDT) and fixed-scope builds with clean handover and full documentation.</p>
+
+<table>
+<tr>
+<td width="56%" valign="top">
+
+#### AI Agents &amp; 24/7 Customer Support Chatbots
+
+Turn your product docs, pricing, and policies into an instant multilingual support assistant deployed directly to Telegram or your website.
+
+- Custom knowledge bases (RAG) with configurable tone and human escalation rules
+- Multi-model routing (OpenAI, Gemini, Cloudflare Workers AI) with automatic fallback
+- Built-in rate limiting, daily token caps, and zero secret exposure on the edge
+
+`Cloudflare Workers` &middot; `KV` &middot; `OpenAI Responses API` &middot; `Gemini`
+
+<a href="https://t.me/test_1shop1_bot"><b>Live Telegram Demo (@test_1shop1_bot) &rarr;</b></a> &nbsp;&middot;&nbsp; <a href="https://alijalayer.github.io/demos/ai-support-bot/"><b>Interactive Settings Panel &rarr;</b></a>
+
+</td>
+<td width="44%" align="center" valign="middle">
+  <a href="https://t.me/test_1shop1_bot"><img src="assets/promo-ai-chatbot.png" width="100%" alt="AI Customer Support Chatbot showcase visual" /></a>
+</td>
+</tr>
+
+<tr>
+<td width="56%" valign="top">
+
+#### Telegram Sales, Order Tracking &amp; Business Bots
+
+Launch a complete automated storefront inside Telegram with instant browsing, cart management, order tracking, and AI-assisted customer care.
+
+- Interactive product catalogs, persistent shopping carts, and automated `ORD-XXXX` tracking codes
+- Built-in admin panel for real-time inventory toggles and order status updates
+- Zero-maintenance serverless hosting on Cloudflare Workers and KV/D1 with webhook verification
+
+`Telegram Bot API` &middot; `Cloudflare Workers` &middot; `KV / D1` &middot; `AI Support`
+
+<a href="https://t.me/test_2shop2_bot"><b>Live Telegram Shop Bot (@test_2shop2_bot) &rarr;</b></a> &nbsp;&middot;&nbsp; <a href="https://alijalayer.github.io/demos/telegram-shop-bot/"><b>Interactive Admin Panel &rarr;</b></a>
+
+</td>
+<td width="44%" align="center" valign="middle">
+  <a href="https://t.me/test_2shop2_bot"><img src="assets/promo-telegram-commerce.png" width="100%" alt="Telegram Sales and Automation Bot showcase visual" /></a>
+</td>
+</tr>
+
+<tr>
+<td width="56%" valign="top">
+
+#### Full-Stack SaaS, Native Android &amp; Interactive 3D
+
+Ship complete web platforms, lightweight mobile apps, and interactive product demos engineered by one senior builder from database to UI.
+
+- End-to-end web products with Next.js, Node.js, Fastify, SQLite, and Cloudflare Edge
+- Pure Java native Android apps (~460 KB APK) with offline sync and in-app updates
+- Real-time LiveKit WebRTC classrooms and interactive Three.js / WebGL showcases
+
+`Next.js` &middot; `Node.js` &middot; `Android Java` &middot; `WebRTC` &middot; `Three.js`
+
+<a href="https://fahmito.ir"><b>Fahmito Platform &rarr;</b></a> &nbsp;&middot;&nbsp; <a href="https://alijalayer.github.io/"><b>Interactive Portfolio &rarr;</b></a>
+
+</td>
+<td width="44%" align="center" valign="middle">
+  <a href="https://alijalayer.github.io/"><img src="assets/promo-fullstack-mobile.png" width="100%" alt="Full-Stack SaaS, Native Android, and Interactive 3D showcase visual" /></a>
+</td>
+</tr>
+</table>
+
+| Engagement Model | Typical Scope | Handover Standard |
+|---|---|---|
+| **Fixed-Scope MVP &amp; Bots** | AI support bots, Telegram commerce bots, admin panels, landing sites | Live deployment, documented source code, secret-safe config, full ownership |
+| **Ongoing Remote Engineering** | Full-stack product features, AI workflows, edge infrastructure, performance | Clear async updates (UTC+3:30), English/Persian communication, zero lock-in |
+
+<div align="center">
+  <a href="mailto:alijalayer79@gmail.com"><img src="https://img.shields.io/badge/Book_a_Project-Email_Ali-0f766e?style=for-the-badge&logo=gmail&logoColor=white" alt="Book a Project via Email" /></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/ali-jalayer/"><img src="https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+  &nbsp;
+  <a href="https://alijalayer.github.io/"><img src="https://img.shields.io/badge/View-Interactive_Portfolio-1e293b?style=for-the-badge&logo=googlechrome&logoColor=white" alt="View Interactive Portfolio" /></a>
+</div>
+
+<br />
+
 ### Engineering &amp; Motion Showreel
 
 <div align="center">
@@ -189,9 +279,17 @@ An offline **first-person stealth mission** for Windows. Cut the floodlights, sl
 
 ---
 
-<div dir="rtl" align="center">
+<div dir="rtl" align="right">
 
-<sub>سلام! من <b>علی جلایری</b> هستم؛ دانشجوی کارشناسی ارشد هوش مصنوعی دانشگاه فردوسی مشهد با پیش‌زمینهٔ فیزیک. نرم‌افزارهایی می‌سازم که واقعاً به کار مردم بیایند؛ از ایده تا سرور، هوش مصنوعی و اپ اندروید.</sub>
+### خدمات و همکاری تجاری
+
+سلام و وقت بخیر. من <b>علی جلایری</b> هستم؛ دانشجوی کارشناسی ارشد هوش مصنوعی دانشگاه فردوسی مشهد با پیش‌زمینهٔ فیزیک. نرم‌افزارهای آماده بهره‌برداری را از مرحلهٔ معماری تا استقرار نهایی روی سرور و لبهٔ شبکه طراحی و پیاده‌سازی می‌کنم:
+
+- <b>چت‌بات پشتیبانی هوشمند فارسی:</b> متصل به پایگاه دانش اختصاصی کسب‌وکار، قابل تنظیم در لحن پاسخ‌گویی و مجهز به سقف مصرف روزانه و مدل پشتیبان خودکار (<a href="https://t.me/test_1shop1_bot">تست زنده در تلگرام</a> · <a href="https://alijalayer.github.io/demos/ai-support-bot/">پنل تنظیمات وب</a>)
+- <b>ربات فروش و اتوماسیون تلگرام:</b> کاتالوگ محصولات، سبد خرید ماندگار، ثبت و پیگیری سفارش با کد اختصاصی، پنل مدیریت موجودی و پشتیبانی هوشمند (<a href="https://t.me/test_2shop2_bot">تست زنده در تلگرام</a> · <a href="https://alijalayer.github.io/demos/telegram-shop-bot/">پنل مدیریت وب</a>)
+- <b>پلتفرم وب، اپلیکیشن اندروید و دموی تعاملی سه‌بعدی:</b> توسعهٔ کامل وب‌اپلیکیشن‌ها (Next.js، Node.js، Cloudflare Workers)، اپلیکیشن اندروید بومی سبک و دموهای تعاملی Three.js (<a href="https://fahmito.ir">پلتفرم فهمیتو</a> · <a href="https://alijalayer.github.io/fa/">نمونه‌کارها</a>)
+
+برای دریافت مشاوره، برآورد هزینه و شروع همکاری پروژه می‌توانید از طریق <a href="mailto:alijalayer79@gmail.com">ایمیل</a> یا <a href="https://www.linkedin.com/in/ali-jalayer/">لینکدین</a> در ارتباط باشید.
 
 </div>
 
