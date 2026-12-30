@@ -29,96 +29,6 @@
 
 <br />
 
-### Available for Contracts, AI Automation &amp; Full-Stack Builds
-
-<div align="center">
-  <a href="mailto:alijalayer79@gmail.com">
-    <img src="assets/promo-services-banner.png" width="100%" alt="Build Fast. Ship Production. AI Agents, Telegram Bots, and Full-Stack Engineering by Ali Jalayer" />
-  </a>
-</div>
-
-<p>Fast, production-ready delivery from system architecture to live edge deployment for startups, agencies, and businesses worldwide. Available for remote contracts (USD, EUR, or USDT) and fixed-scope builds with clean handover and full documentation.</p>
-
-<table>
-<tr>
-<td width="56%" valign="top">
-
-#### AI Agents &amp; 24/7 Customer Support Chatbots
-
-Turn your product docs, pricing, and policies into an instant multilingual support assistant deployed directly to Telegram or your website.
-
-- Custom knowledge bases (RAG) with configurable tone and human escalation rules
-- Multi-model routing (OpenAI, Gemini, Cloudflare Workers AI) with automatic fallback
-- Built-in rate limiting, daily token caps, and zero secret exposure on the edge
-
-`Cloudflare Workers` &middot; `KV` &middot; `OpenAI Responses API` &middot; `Gemini`
-
-<a href="https://t.me/test_1shop1_bot"><b>Live Telegram Demo (@test_1shop1_bot) &rarr;</b></a> &nbsp;&middot;&nbsp; <a href="https://alijalayer.github.io/demos/ai-support-bot/"><b>Interactive Settings Panel &rarr;</b></a>
-
-</td>
-<td width="44%" align="center" valign="middle">
-  <a href="https://t.me/test_1shop1_bot"><img src="assets/promo-ai-chatbot.png" width="100%" alt="AI Customer Support Chatbot showcase visual" /></a>
-</td>
-</tr>
-
-<tr>
-<td width="56%" valign="top">
-
-#### Telegram Sales, Order Tracking &amp; Business Bots
-
-Launch a complete automated storefront inside Telegram with instant browsing, cart management, order tracking, and AI-assisted customer care.
-
-- Interactive product catalogs, persistent shopping carts, and automated `ORD-XXXX` tracking codes
-- Built-in admin panel for real-time inventory toggles and order status updates
-- Zero-maintenance serverless hosting on Cloudflare Workers and KV/D1 with webhook verification
-
-`Telegram Bot API` &middot; `Cloudflare Workers` &middot; `KV / D1` &middot; `AI Support`
-
-<a href="https://t.me/test_2shop2_bot"><b>Live Telegram Shop Bot (@test_2shop2_bot) &rarr;</b></a> &nbsp;&middot;&nbsp; <a href="https://alijalayer.github.io/demos/telegram-shop-bot/"><b>Interactive Admin Panel &rarr;</b></a>
-
-</td>
-<td width="44%" align="center" valign="middle">
-  <a href="https://t.me/test_2shop2_bot"><img src="assets/promo-telegram-commerce.png" width="100%" alt="Telegram Sales and Automation Bot showcase visual" /></a>
-</td>
-</tr>
-
-<tr>
-<td width="56%" valign="top">
-
-#### Full-Stack SaaS, Native Android &amp; Interactive 3D
-
-Ship complete web platforms, lightweight mobile apps, and interactive product demos engineered by one senior builder from database to UI.
-
-- End-to-end web products with Next.js, Node.js, Fastify, SQLite, and Cloudflare Edge
-- Pure Java native Android apps (~460 KB APK) with offline sync and in-app updates
-- Real-time LiveKit WebRTC classrooms and interactive Three.js / WebGL showcases
-
-`Next.js` &middot; `Node.js` &middot; `Android Java` &middot; `WebRTC` &middot; `Three.js`
-
-<a href="https://fahmito.ir"><b>Fahmito Platform &rarr;</b></a> &nbsp;&middot;&nbsp; <a href="https://alijalayer.github.io/"><b>Interactive Portfolio &rarr;</b></a>
-
-</td>
-<td width="44%" align="center" valign="middle">
-  <a href="https://alijalayer.github.io/"><img src="assets/promo-fullstack-mobile.png" width="100%" alt="Full-Stack SaaS, Native Android, and Interactive 3D showcase visual" /></a>
-</td>
-</tr>
-</table>
-
-| Engagement Model | Typical Scope | Handover Standard |
-|---|---|---|
-| **Fixed-Scope MVP &amp; Bots** | AI support bots, Telegram commerce bots, admin panels, landing sites | Live deployment, documented source code, secret-safe config, full ownership |
-| **Ongoing Remote Engineering** | Full-stack product features, AI workflows, edge infrastructure, performance | Clear async updates (UTC+3:30), English/Persian communication, zero lock-in |
-
-<div align="center">
-  <a href="mailto:alijalayer79@gmail.com"><img src="https://img.shields.io/badge/Book_a_Project-Email_Ali-0f766e?style=for-the-badge&logo=gmail&logoColor=white" alt="Book a Project via Email" /></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/ali-jalayer/"><img src="https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
-  &nbsp;
-  <a href="https://alijalayer.github.io/"><img src="https://img.shields.io/badge/View-Interactive_Portfolio-1e293b?style=for-the-badge&logo=googlechrome&logoColor=white" alt="View Interactive Portfolio" /></a>
-</div>
-
-<br />
-
 ### Engineering &amp; Motion Showreel
 
 <div align="center">
@@ -250,6 +160,52 @@ An offline **first-person stealth mission** for Windows. Cut the floodlights, sl
 
 </td>
 </tr>
+
+<tr>
+<td width="68%" valign="top">
+
+#### [AI Customer Support Chatbot (Persian &amp; Multilingual)](https://t.me/test_1shop1_bot) <sup>`LIVE`</sup>
+
+24/7 customer support assistant on Telegram with an interactive web settings panel, isolated per-user knowledge base, and strict API cost protection.
+
+- Custom RAG knowledge base (`/addkb`) with live tone switching (formal, friendly, concise)
+- Multi-model routing (**OpenAI Responses API** with automatic **Cloudflare Workers AI** &amp; local KB fallback)
+- Per-user &amp; global daily quota caps in KV, burst rate limiting, and `timingSafeEqual` webhook verification
+
+`Cloudflare Workers` · `KV` · `OpenAI Responses API` · `Workers AI`
+
+<a href="https://t.me/test_1shop1_bot"><b>Live Telegram Bot (@test_1shop1_bot) ↗</b></a> &nbsp;·&nbsp; <a href="https://alijalayer.github.io/demos/ai-support-bot/"><b>Interactive Settings Panel ↗</b></a>
+
+</td>
+<td width="32%" align="center" valign="middle">
+
+<a href="https://t.me/test_1shop1_bot"><img src="assets/promo-ai-chatbot.png" width="280" alt="AI Customer Support Chatbot showcase" /></a>
+
+</td>
+</tr>
+
+<tr>
+<td width="68%" valign="top">
+
+#### [Telegram Sales, Order Tracking &amp; Support Bot](https://t.me/test_2shop2_bot) <sup>`LIVE`</sup>
+
+Complete serverless storefront inside Telegram combining product browsing, persistent shopping carts, order tracking, admin inventory controls, and AI support.
+
+- Interactive catalog, KV-backed cart, automated `ORD-XXXX` order codes, and live order lookup
+- Built-in `/admin` demo panel for instant stock toggles and step-by-step order status updates
+- Free-text AI support grounded in the live product catalog with daily quota protection
+
+`Telegram Bot API` · `Cloudflare Workers` · `KV` · `AI Support`
+
+<a href="https://t.me/test_2shop2_bot"><b>Live Telegram Bot (@test_2shop2_bot) ↗</b></a> &nbsp;·&nbsp; <a href="https://alijalayer.github.io/demos/telegram-shop-bot/"><b>Interactive Admin Panel ↗</b></a>
+
+</td>
+<td width="32%" align="center" valign="middle">
+
+<a href="https://t.me/test_2shop2_bot"><img src="assets/promo-telegram-commerce.png" width="280" alt="Telegram Sales and Support Bot showcase" /></a>
+
+</td>
+</tr>
 </table>
 
 ---
@@ -275,6 +231,31 @@ An offline **first-person stealth mission** for Windows. Cut the floodlights, sl
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=alijalayer&hide_border=true&background=00000000&ring=14b8a6&fire=f59e0b&currStreakLabel=14b8a6&sideLabels=94a3b8&dates=64748b&currStreakNum=14b8a6&sideNums=14b8a6" height="160" alt="GitHub Streak" />
+</div>
+
+---
+
+### Commercial Services &amp; Collaboration
+
+<div align="center">
+  <a href="mailto:alijalayer79@gmail.com">
+    <img src="assets/promo-services-banner.png" width="100%" alt="Build Fast. Ship Production. AI Agents, Telegram Bots, and Full-Stack Engineering by Ali Jalayer" />
+  </a>
+</div>
+
+<p>Fast, production-ready delivery from architecture to live edge deployment for startups, agencies, and businesses worldwide. Available for remote contracts (USD, EUR, or USDT) and fixed-scope builds with clean handover and full documentation.</p>
+
+| Engagement Model | Typical Scope | Handover Standard |
+|---|---|---|
+| **Fixed-Scope MVP &amp; Bots** | AI support bots, Telegram commerce bots, admin panels, landing sites | Live deployment, documented source code, secret-safe config, full ownership |
+| **Ongoing Remote Engineering** | Full-stack product features, AI workflows, edge infrastructure, performance | Clear async updates (UTC+3:30), English/Persian communication, zero lock-in |
+
+<div align="center">
+  <a href="mailto:alijalayer79@gmail.com"><img src="https://img.shields.io/badge/Book_a_Project-Email_Ali-0f766e?style=for-the-badge&logo=gmail&logoColor=white" alt="Book a Project via Email" /></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/ali-jalayer/"><img src="https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+  &nbsp;
+  <a href="https://alijalayer.github.io/"><img src="https://img.shields.io/badge/View-Interactive_Portfolio-1e293b?style=for-the-badge&logo=googlechrome&logoColor=white" alt="View Interactive Portfolio" /></a>
 </div>
 
 ---
