@@ -213,7 +213,7 @@ Complete serverless storefront inside Telegram combining product browsing, persi
 ### Core Stack &amp; Capabilities
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,nextjs,react,nodejs,cloudflare,sqlite,java,androidstudio,linux,docker,git,github&perline=14&theme=dark" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=python,ts,js,nextjs,react,nodejs,cloudflare,aws,docker,kubernetes,sqlite,java,linux,git,github&perline=15&theme=dark" alt="Tech Stack" />
 </div>
 
 <br />
@@ -223,7 +223,7 @@ Complete serverless storefront inside Telegram combining product browsing, persi
 | **AI &amp; Agents** | Google Gemini API &amp; Live API, Model Context Protocol (MCP), RAG pipelines, structured tool calling, autonomous workflow automation |
 | **Full-Stack &amp; Edge** | Next.js, React, TypeScript, Node.js, Fastify, Cloudflare Workers (D1, R2, Durable Objects), SQLite, REST APIs, Core Web Vitals |
 | **Systems &amp; Mobile** | Pure Java Android SDK (offline-first &amp; auto-updating APKs), Capacitor, Python Win32 / Windows Ink API, LiveKit WebRTC |
-| **Ops &amp; Visual Engineering** | Linux servers, Nginx/Apache, Let's Encrypt HTTPS, systemd, FFmpeg, Three.js / WebGL, programmatic product demo videos |
+| **Cloud, Ops &amp; Visual Engineering** | AWS, Docker, Kubernetes, CI/CD, Linux servers, Nginx/Apache, Let's Encrypt HTTPS, systemd, FFmpeg, Three.js / WebGL, programmatic product demo videos |
 
 ---
 
